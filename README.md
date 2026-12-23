@@ -5,9 +5,11 @@
 ## 使用
 
 ```bash
-python src/hello.py            # Hello, world!
-python src/hello.py Codex      # Hello, Codex!
-python src/hello.py -u Codex   # HELLO, CODEX!
+python src/hello.py                # Hello, world!
+python src/hello.py Codex          # Hello, Codex!
+python src/hello.py -U Codex       # HELLO, CODEX!
+python src/hello.py --upper Codex  # 旧写法，仍然兼容
+python src/hello.py --help         # 查看全部可用参数
 ```
 
 ## 目录结构
